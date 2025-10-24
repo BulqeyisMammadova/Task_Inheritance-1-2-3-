@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Balqeyis\\Desktop\\VehicleInheritance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FED58F-4404-405E-B563-710B1C945CC2}|VehicleInheritance\\VehicleInheritance.csproj|c:\\users\\balqeyis\\desktop\\vehicleinheritance\\vehicleinheritance\\class\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FED58F-4404-405E-B563-710B1C945CC2}|VehicleInheritance\\VehicleInheritance.csproj|solutionrelative:vehicleinheritance\\class\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FED58F-4404-405E-B563-710B1C945CC2}|VehicleInheritance\\VehicleInheritance.csproj|c:\\users\\balqeyis\\desktop\\vehicleinheritance\\vehicleinheritance\\class\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FED58F-4404-405E-B563-710B1C945CC2}|VehicleInheritance\\VehicleInheritance.csproj|solutionrelative:vehicleinheritance\\class\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5FED58F-4404-405E-B563-710B1C945CC2}|VehicleInheritance\\VehicleInheritance.csproj|c:\\users\\balqeyis\\desktop\\vehicleinheritance\\vehicleinheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5FED58F-4404-405E-B563-710B1C945CC2}|VehicleInheritance\\VehicleInheritance.csproj|solutionrelative:vehicleinheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\VehicleInheritance\\VehicleInheritance\\Class\\Car.cs",
+              "RelativeDocumentMoniker": "VehicleInheritance\\Class\\Car.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\VehicleInheritance\\VehicleInheritance\\Class\\Car.cs",
+              "RelativeToolTip": "VehicleInheritance\\Class\\Car.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwB0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:49:15.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\VehicleInheritance\\VehicleInheritance\\Class\\Vehicle.cs",
+              "RelativeDocumentMoniker": "VehicleInheritance\\Class\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\VehicleInheritance\\VehicleInheritance\\Class\\Vehicle.cs",
+              "RelativeToolTip": "VehicleInheritance\\Class\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:47:45.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\VehicleInheritance\\VehicleInheritance\\Program.cs",
+              "RelativeDocumentMoniker": "VehicleInheritance\\Program.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\VehicleInheritance\\VehicleInheritance\\Program.cs",
+              "RelativeToolTip": "VehicleInheritance\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:47:03.893Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

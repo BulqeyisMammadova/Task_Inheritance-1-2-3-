@@ -1,0 +1,14 @@
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\bin\Debug\net8.0\PersonInheritance.exe
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\bin\Debug\net8.0\PersonInheritance.deps.json
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\bin\Debug\net8.0\PersonInheritance.runtimeconfig.json
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\bin\Debug\net8.0\PersonInheritance.dll
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\bin\Debug\net8.0\PersonInheritance.pdb
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\PersonInheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\PersonInheritance.AssemblyInfoInputs.cache
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\PersonInheritance.AssemblyInfo.cs
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\PersonInheritance.csproj.CoreCompileInputs.cache
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\PersonInheritance.dll
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\refint\PersonInheritance.dll
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\PersonInheritance.pdb
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\PersonInheritance.genruntimeconfig.cache
+C:\Users\Balqeyis\Desktop\PersonInheritance\PersonInheritance\obj\Debug\net8.0\ref\PersonInheritance.dll
